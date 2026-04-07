@@ -1,0 +1,13 @@
+mcp>=1.8.0
+fastapi>=0.100.0
+uvicorn>=0.20.0
+sse-starlette>=1.0.0
+httpx>=0.24.0
+mne>=1.5.0
+h5py>=3.8.0
+xgboost>=1.7.0
+tabpfn==6.3.2
+scipy>=1.10.0
+numpy>=1.24.0
+scikit-learn>=1.2.0
+tqdm>=4.65.0

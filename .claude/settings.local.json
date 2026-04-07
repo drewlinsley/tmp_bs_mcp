@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//workspace/**)",
+      "Bash(tar xzf:*)",
+      "Bash(uv pip:*)",
+      "Bash(curl -LsSf https://astral.sh/uv/install.sh)",
+      "Bash(sh)",
+      "Bash(export PATH=\"/root/.local/bin:$PATH\")",
+      "Bash(python server/mcp_server.py --checkpoint checkpoint/best_model.pt --classifier-dir server/classifiers --feature-classifier-dir server/feature_classifiers --port 8080 --device cuda)",
+      "Bash(python server/mcp_server.py --checkpoint checkpoint/best_model.pt --classifier-dir server/classifiers --feature-classifier-dir server/feature_classifiers --port 8080 --device cpu)",
+      "Bash(curl -s http://localhost:8080/)",
+      "Bash(curl -s http://localhost:8080/docs)",
+      "Bash(curl -s http://localhost:8080/health)"
+    ]
+  }
+}

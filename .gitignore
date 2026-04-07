@@ -1,0 +1,13 @@
+# Large model files
+checkpoint/
+server/classifiers/*.pkl
+server/feature_classifiers/*.pkl
+data/condition_embeddings.pt
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Uploads
+/tmp/neocog_uploads/
